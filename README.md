@@ -56,7 +56,7 @@ User Query
 ## ⚙️ Prerequisites
 
 Make sure you have:
-- **Python 3.10+** installed (`python --version`)
+- **Python 3.11+** installed (`python --version`)
 - **pip** package manager
 - An API key from **Groq** (free) OR **OpenAI**
 
@@ -86,7 +86,7 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-You should see `(venv)` in your terminal prompt.
+You should see '(venv)' in your terminal prompt.
 
 ---
 
@@ -104,8 +104,6 @@ pip install -r requirements.txt
 ### STEP 4 — Configure Environment Variables
 
 ```bash
-# Copy the example file
-cp .env.example .env
 
 # Open .env and fill in your API keys
 # On Windows: notepad .env
@@ -116,19 +114,17 @@ cp .env.example .env
 
 ```env
 # Choose your LLM provider
-LLM_PROVIDER=groq          # groq | openai | ollama
+LLM_PROVIDER=openai          # groq | openai | ollama
 
 # Choose embedding provider
 EMBED_PROVIDER=openai      # openai | ollama
 
 # Groq API Key (Free at https://console.groq.com)
-GROQ_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxx
+OPEN_API_KEY=gsk_xxxxxxxxxxxxxxxxxxxxxxxx
 
 # OpenAI API Key (for embeddings — needed even with Groq LLM)
 OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxx
 ```
-
-> 💡 **Tip:** Even if you use Groq as LLM, you still need OpenAI for embeddings (unless you set `EMBED_PROVIDER=ollama`).
 
 ---
 
