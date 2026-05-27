@@ -1,0 +1,82 @@
+Artificial Intelligence and Machine Learning - Knowledge Base
+=============================================================
+
+WHAT IS ARTIFICIAL INTELLIGENCE?
+Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think, learn, and problem-solve. AI systems can perform tasks such as visual perception, speech recognition, decision-making, and language translation.
+
+TYPES OF AI
+1. Narrow AI (Weak AI): Designed for a specific task (e.g., voice assistants, recommendation systems).
+2. General AI (Strong AI): Hypothetical AI with human-level reasoning across all domains.
+3. Super AI: Theoretical AI surpassing human intelligence in every field.
+
+WHAT IS MACHINE LEARNING?
+Machine Learning (ML) is a subset of AI that enables computers to learn from data without being explicitly programmed. Key categories include:
+- Supervised Learning: Models learn from labeled data (e.g., image classification).
+- Unsupervised Learning: Models find patterns in unlabeled data (e.g., clustering).
+- Reinforcement Learning: Models learn via rewards and penalties (e.g., game-playing agents).
+
+WHAT IS DEEP LEARNING?
+Deep Learning is a subset of ML using artificial neural networks with many layers (deep networks). It excels at tasks like image recognition, NLP, and speech synthesis. Examples include CNNs (image tasks) and Transformers (language tasks).
+
+WHAT IS NATURAL LANGUAGE PROCESSING (NLP)?
+NLP is a field of AI focused on enabling machines to understand and generate human language. Applications include:
+- Chatbots and virtual assistants
+- Sentiment analysis
+- Machine translation
+- Text summarization
+
+LARGE LANGUAGE MODELS (LLMs)
+LLMs are deep learning models trained on massive text corpora to understand and generate natural language. Examples:
+- GPT-4 (OpenAI)
+- LLaMA (Meta)
+- Mistral
+- Gemini (Google)
+
+RETRIEVAL-AUGMENTED GENERATION (RAG)
+RAG is a technique that enhances LLM responses by retrieving relevant information from external knowledge sources (like PDFs or databases) before generating an answer. This reduces hallucinations and improves factual accuracy.
+RAG Pipeline:
+1. Document ingestion and chunking
+2. Embedding generation (convert text to vectors)
+3. Vector store indexing (e.g., ChromaDB, FAISS)
+4. Query-time retrieval (find similar chunks)
+5. Augmented prompt sent to LLM
+6. LLM generates context-grounded response
+
+LANGCHAIN FRAMEWORK
+LangChain is an open-source framework for building LLM-powered applications. Key components:
+- Document Loaders: Load PDFs, web pages, CSVs, etc.
+- Text Splitters: Break documents into chunks
+- Embeddings: Convert text to vectors
+- Vector Stores: Store and retrieve vector embeddings
+- Chains: Compose LLMs with prompts and tools
+- Agents: LLMs that use tools dynamically
+
+VECTOR DATABASES
+Vector databases store embeddings and enable similarity search:
+- ChromaDB: Lightweight, local, open-source
+- FAISS: Facebook's efficient similarity search library
+- Weaviate: Cloud-native, hybrid search
+- Qdrant: High-performance, filtering support
+- Pinecone: Managed cloud vector DB
+
+COMMON AI METRICS
+- Accuracy: Correct predictions / total predictions
+- Precision: True positives / (true positives + false positives)
+- Recall: True positives / (true positives + false negatives)
+- F1 Score: Harmonic mean of precision and recall
+- BLEU Score: For evaluating language generation quality
+
+AI ETHICS PRINCIPLES
+1. Fairness: AI should not discriminate based on protected attributes.
+2. Transparency: Decisions should be explainable and interpretable.
+3. Privacy: User data should be protected.
+4. Accountability: Clear responsibility for AI decisions.
+5. Safety: AI must not cause harm.
+
+APPLICATIONS OF AI IN INDUSTRY
+- Healthcare: Disease diagnosis, drug discovery, medical imaging
+- Finance: Fraud detection, algorithmic trading, credit scoring
+- Education: Personalized learning, automated grading
+- Retail: Recommendation systems, demand forecasting
+- Manufacturing: Predictive maintenance, quality control
+- Transportation: Self-driving cars, route optimization

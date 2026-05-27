@@ -1,0 +1,21 @@
+1. Create virtual environment
+python -m venv venv
+
+2. Activate venv
+Windows: venv\Scripts\activate
+
+3. Install dependencies
+pip install -r requirements.txt
+
+4. Add your OpenAI API key in backend/.env
+OPENAI_API_KEY=your_key
+
+5. Start backend
+cd backend
+uvicorn app:app --host 0.0.0.0 --port 8000 --reload
+
+6. Start frontend in new terminal
+cd frontend
+streamlit run streamlit_app.py
+
+7. Upload PDF/TXT/CSV/MD files and chat with documents.
